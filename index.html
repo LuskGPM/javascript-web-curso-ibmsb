@@ -51,5 +51,26 @@
         <input type="button" value="Clique aqui" onclick="funcaoprincipal(function exibirNome(nome) {alert(`O nome é ${nome}`)})" style="background-color: rgb(255, 0, 0);">
     </div>
     <script src="main.js"></script>
+    <script>
+        var livro = {
+            titulo: 'Oiii',
+            autor: 'xereleps',
+            info:function (){
+                return this.titulo + ' - ' + this.autor
+            }
+        }
+        let i;
+        let num = [1, 2, 3, 4]
+
+        console.log(typeof livro.info)
+        console.log(typeof livro.info())
+        console.log(calculo(undefined))
+        console.log(i)
+        console.log(num[4])
+
+        function calculo(x) {
+            return (x);
+        }
+    </script>
 </body>
 </html>
