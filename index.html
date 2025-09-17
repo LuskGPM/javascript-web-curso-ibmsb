@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        var nomes = [
+        'Lucas',
+        'Maria',
+        'João',
+        'Pedro',
+        'Ana'
+        ]
+        var numeros = new Array;
+        numeros = [2, 4, 90, 72, 6, 44]
+    </script>
+</head>
+<body>
+    <p onclick="alert('Hello World!')">Clique aqui</p>
+    <div>
+        <p>Nomes na array:</p>
+        <p id="nomes"></p>
+    </div>
+    <div>
+        <p>tamanho da array:</p>
+        <p id="tamanho"></p>
+    </div>
+    <div>
+        <p>Adicione elementos no array:</p>
+        <input type="text" id="adicionar">
+        <br><br>
+        <input type="button" value="Adicionar no final" onclick="adicionarValorFinal()" style="background-color: rgb(9, 199, 9);">
+        <br><br>
+        <input type="button" value="Adicionar no início" onclick="adicionarValorInicio()" style="background-color: rgb(0, 208, 255);">
+        <br><br>
+        <input type="button" value="Remover primeiro" onclick="removerPrimeiro()" style="background-color: rgb(246, 255, 0);">
+        <br><br>
+        <input type="button" value="Remover último" onclick="removerUltimo()" style="background-color: rgb(255, 0, 0);">
+        <br><br>
+        <input type="button" value="Ordenar" onclick="ordenar()" style="background-color: rgb(255, 0, 0);">
+        <br><br>
+        <input type="button" value="Ordenar inverso" onclick="ordenarInverso()" style="background-color: rgb(255, 0, 0);">
+    </div>
+    <div>
+        <p>utilizando rest y spread</p>
+        <p id="rest-spread"></p>
+    </div>
+    <div>
+        <p>utilizando callback</p>
+        <input type="button" value="Clique aqui" onclick="funcaoprincipal(function exibirNome(nome) {alert(`O nome é ${nome}`)})" style="background-color: rgb(255, 0, 0);">
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
